@@ -1,4 +1,7 @@
-﻿// Movie Finder app script
+﻿//Github : https://github.com/Rinmochi/Movie-Finder
+//Discord : Rinmochi 
+
+// Movie Finder app script
 /*
  This file contains the complete client-side logic for a movie search
  interface powered by the OMDB API.
